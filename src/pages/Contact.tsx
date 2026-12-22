@@ -397,9 +397,6 @@ const Contact = () => {
           <a className="text-blue-600 underline" href="https://linkedin.com/in/nitishdeveloper" target="_blank" rel="noreferrer">LinkedIn</a>
           <a className="text-blue-600 underline" href="https://www.codechef.com/users/nitish1405" target="_blank" rel="noreferrer">CodeChef</a>
         </div>
-            <p className="mt-14 text-black-500">
-              Contact form is currently unavailable.
-            </p>
           </div>
           <FoxCanvas currentAnimation="idle" />
         </section>
