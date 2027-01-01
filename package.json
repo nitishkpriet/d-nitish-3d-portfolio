@@ -19,7 +19,7 @@
     "react-google-recaptcha-v3": "^1.11.0",
     "react-router-dom": "^7.18.5",
     "react-vertical-timeline-component": "^4.0.0",
-    "resend": "^6.38.1",
+    "resend": "^6.51.2",
     "three": "^0.187.0"
   },
   "devDependencies": {
